@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Terminei a graduação em Engenharia de Software na Unicesumar e aguardo a colação de grau em fevereiro de 2027. Tenho dois projetos em produção: uma plataforma full stack que desenvolvi em equipe e um app de controle de gastos por voz que fiz sozinho. Também trabalhei com suporte técnico remoto e participei de projetos de extensão e do TCC usando Scrum.
+Terminei a graduação em Engenharia de Software na Unicesumar e aguardo a colação de grau em fevereiro de 2027. Tenho projetos em produção, dentre eles: uma plataforma full stack que desenvolvi em equipe e um app de controle de gastos por voz que fiz sozinho. Também trabalhei com suporte técnico remoto e participei de projetos de extensão e do TCC usando Scrum.
 
 Falo português (nativo) e inglês (avançado).
 
