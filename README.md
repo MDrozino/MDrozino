@@ -61,14 +61,14 @@ Também tenho experiência com Scrum e com a integração de APIs de IA (Gemini 
 
 ## Experiências
 
-**Unidb1**, projeto de extensão em desenvolvimento de software (10/2026 até hoje)<br>
-Desenvolvo software para as clínicas de saúde da Unicesumar em equipes autogeridas, com Scrum e entregas contínuas.
+- **Unidb1**, projeto de extensão em desenvolvimento de software (10/2026 até hoje)<br>
+Desenvolvemos software para as clínicas de saúde da Unicesumar em equipes autogeridas, com Scrum e entregas contínuas. Executando desde a analise de requisitos, até organização das equipes e desenvolvimento do produto.
 
-**Suporte técnico remoto**, autônomo (2024)<br>
+- **Suporte técnico remoto**, autônomo (2024)<br>
 Resolvia remotamente, pelo AnyDesk, problemas de software, configuração e conexão. Também instalava e configurava sistemas e aplicativos.
 
-**Recria Tech**, projeto de extensão (2024)<br>
-Recondicionava computadores para doação à comunidade: da busca por peças até a montagem, a configuração e a entrega.
+- **Recria Tech**, projeto de extensão (2024)<br>
+Recondicionamos computadores para doação à comunidade: da busca por peças através de doações, separação de componentes, limpeza, até a montagem, a configuração e a entrega.
 
 ## Formação
 
