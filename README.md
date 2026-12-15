@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/miguel-drozino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:migueldrozino1@gmail.com"><img src="https://img.shields.io/badge/migueldrozino1@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="migueldrozino1@gmail.com"></a>
+  <a href="https://linkedin.com/in/miguel-drozino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=migueldrozino1@gmail.com"><img src="https://img.shields.io/badge/migueldrozino1@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="migueldrozino1@gmail.com"></a>
 </p>
 
 ## Sobre mim
